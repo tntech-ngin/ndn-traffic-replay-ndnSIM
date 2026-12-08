@@ -15,3 +15,9 @@ Custom version of NS-3 and specified version of ndnSIM needs to be installed. Th
 Assuming NS-3 is installed in a standard location, the application can be run using the following command:
 
     ./waf --run ndn-replay-point-to-point
+
+## Related
+
+- Dataset: [NDN traffic traces from the NDN testbed](https://tntech-ngin.net/datasets/ndn-traffic-traces/)
+- Paper: [Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed](https://tntech-ngin.net/publication/capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed/) (ACM ICN 2023)
+- Lab: [NGIN Lab, Tennessee Tech](https://tntech-ngin.net/)
